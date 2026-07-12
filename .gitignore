@@ -1,0 +1,55 @@
+# --- Secrets / credentials ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# --- Personal / portfolio data (do not publish) ---
+holdings.csv
+holdings.csv.bak
+axiom_memory.json
+axiom_directives.json
+axiom_directives.md
+axiom_saved.json
+ff_candidates.json
+brief_logs/
+
+# --- Generated screen/calibration artifacts ---
+axiom_upgrades/cache/
+ohlcv.parquet
+screen_candidates.json
+axiom_calibration.json
+last_council_verdicts.json
+seat_reliability.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# --- macOS metadata ---
+.DS_Store
+._*
+
+# --- Editor / tooling ---
+.idea/
+.vscode/
+.claude/settings.local.json
+
+# --- Dashboard frontend build artifacts ---
+dashboard/node_modules/
+dashboard/dist/
+
+# --- Duplicate source archives ---
+files.zip
+
+# predictions history (personal portfolio data — see predictions_log.py)
+predictions_history.jsonl
+predictions_history.jsonl.bak
+
+# self-memory RAG index (embeds private thesis/calibration text — never publish)
+memory_index/

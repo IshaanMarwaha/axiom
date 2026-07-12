@@ -1,0 +1,21 @@
+# AXIOM core dependencies (see also axiom_upgrades/requirements.txt for the screen package)
+anthropic
+python-dotenv
+yfinance
+finnhub-python
+pandas
+numpy
+requests
+# axiom_upgrades screening package (Tier-0 cache + themes clustering)
+scipy>=1.10
+pyarrow>=12.0
+# dashboard backend (dashboard_server.py — FastAPI + React; CLI unaffected)
+fastapi
+uvicorn
+# self-memory RAG layer (BuildSpecSelfMemory — local index, keyless; see self_memory.py)
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+langgraph
+chromadb
+sentence-transformers
